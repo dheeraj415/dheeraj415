@@ -36,5 +36,5 @@
 
 ## Connect With Me
 
-- LinkedIn: Coming Soon
+- LinkedIn: [View my LinkedIn profile](https://www.linkedin.com/in/dheeraj-kumar-159122431/)
 - GitHub: [dheeraj415](https://github.com/dheeraj415)
