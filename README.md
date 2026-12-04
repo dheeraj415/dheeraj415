@@ -1,16 +1,40 @@
-## Hi there 👋
 
-<!--
-**dheeraj415/dheeraj415** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I am Dheeraj Kumar! 👋
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- B.Tech CSE Student at K.R. Mangalam University, Gurugram
+- Specialisation: Cybersecurity
+- Currently learning Linux shell scripting, Git/GitHub workflows and Python
+- Interested in Cybersecurity, Ethical Hacking and Network Security
+
+## Technical Skills
+
+| Category | Technologies |
+|------------|-----------------------------------------------------|
+| Languages | Python (Beginner), Bash / Shell Scripting, JavaScript |
+| Tools | Git, GitHub, VS Code, Linux Terminal, Postman |
+| Concepts | File Systems, Process Management, REST APIs, Markdown |
+| Web Development | HTML, CSS, JavaScript |
+
+## Featured Projects
+
+- [CSE103 Lab — LAB 3](https://github.com/dheeraj415/cse103-lab-LAB3)
+
+  Git workflows, API interaction and Markdown documentation.
+
+- [Cybersecurity Portfolio](https://github.com/dheeraj415/cyber-portfolio)
+
+  Personal technical portfolio.
+
+## Currently Working On
+
+- Semester 1 laboratory projects
+- Building daily problem-solving habits
+- Linux and networking fundamentals
+- Developing practical cybersecurity skills
+
+## Connect With Me
+
+- LinkedIn: Coming Soon
+- GitHub: [dheeraj415](https://github.com/dheeraj415)
