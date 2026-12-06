@@ -26,6 +26,10 @@
 - [Cybersecurity Portfolio](https://github.com/dheeraj415/cyber-portfolio)
 
   Personal technical portfolio.
+  
+  - [DeveloperPortfolio](https://github.com/dheeraj415/DeveloperPortfolio)
+  - Linux documentation, Bash automation, REST API
+    interaction and professional developer portfolio.
 
 ## Currently Working On
 
